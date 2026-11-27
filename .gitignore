@@ -1,0 +1,18 @@
+# secrets and local environment
+.env
+.env.*
+!.env.example
+# local test output, backups and any private files
+tests/e2e/out/
+backups/
+uploads/
+private/
+*.zip
+hager-library-*.json
+experiments-*.csv
+# tooling
+.venv/
+__pycache__/
+node_modules/
+.DS_Store
+Thumbs.db
